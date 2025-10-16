@@ -1,0 +1,483 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Open Sans", sans-serif;
+}
+
+body {
+  background-color: #edf7f6;
+  color: #333333;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  flex-wrap: wrap;
+}
+
+#title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-left: 10px;
+}
+
+.logo {
+  width: 60px;
+  height: auto;
+}
+
+.clinic-name h1 {
+  color: #006e7f;
+  font-family: "Open Sans", sans-serif;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.5px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.menu-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #eafcfa, #d4f3ef);
+  color: #006e7f;
+  border: 2px solid #495458;
+  padding: 10px 22px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.menu-btn:hover {
+  background: linear-gradient(135deg, #bdece3, #a8e2d8);
+  color: #004c54;
+  transform: scale(1.05);
+}
+
+.menu-btn.destaque {
+  background: linear-gradient(135deg, #00a896, #028f7b);
+  color: #fff;
+  border: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.menu-btn.destaque:hover {
+  background: linear-gradient(135deg, #009583, #007f6e);
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  flex-wrap: wrap;
+  background: linear-gradient(to right, #e0f7f5, #f7fdfd);
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+  padding-right: 40px;
+}
+
+.hero-text h2 {
+  color: #006e7f;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  font-family: "Open Sans", sans-serif;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.hero-text input[type="submit"] {
+  background: linear-gradient(135deg, #00a896, #028f7b);
+  color: white;
+  border: none;
+  padding: 15px 35px;
+  font-size: 1rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.hero-text input[type="submit"]:hover {
+  background: linear-gradient(135deg, #009583, #007f6e);
+  transform: scale(1.05);
+}
+
+.hero-image img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-image img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+footer {
+  background-color: #006e7f;
+  color: white;
+  padding: 40px 60px 20px;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin-bottom: 20px;
+}
+
+.footer-info h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #ffffff;
+  font-family: "Open Sans", sans-serif;
+}
+
+.footer-info p {
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+.footer-info a {
+  color: #aef6da;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+.footer-map iframe {
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.3);
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #d9f9f0;
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav ul {
+    justify-content: center;
+    margin-top: 15px;
+  }
+
+  #title {
+    justify-content: center;
+  }
+
+  main {
+    flex-direction: column;
+    padding: 40px;
+  }
+
+  .hero-text {
+    padding-right: 0;
+    text-align: center;
+  }
+
+  .hero-image {
+    margin-top: 30px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-map iframe {
+    width: 100%;
+    max-width: 400px;
+  }
+}
+
+.team-section {
+  text-align: center;
+  padding: 60px;
+  background: linear-gradient(to right, #f7fdfd, #e0f7f5);
+}
+
+.team-section h2 {
+  color: #006e7f;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-family: "Open Sans", sans-serif;
+}
+
+.team-intro {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.team-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.team-member {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 25px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+  display: block;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+  background-color: #f0fdfa;
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  height: 220px;
+  margin-bottom: 20px;
+}
+
+.team-member h3 {
+  color: #006e7f;
+  font-size: 1.2rem;
+  margin-bottom: 5px;
+}
+
+.specialty {
+  color: #333;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.crm {
+  color: #777;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+  .team-section {
+    padding: 40px 20px;
+  }
+
+  .team-member {
+    width: 80%;
+    max-width: 300px;
+  }
+}
+
+.team-member img {
+  width: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  height: 220px;
+  margin-bottom: 20px;
+  transition: transform 0.4s ease;
+}
+
+.team-member:hover img {
+  transform: scale(1.07);
+}
+
+.services-section {
+  text-align: center;
+  padding: 60px;
+  background: linear-gradient(to right, #e0f7f5, #f7fdfd);
+}
+
+.services-section h2 {
+  color: #006e7f;
+  font-size: 2rem;
+  margin-bottom: 10px;
+  font-family: "Open Sans", sans-serif;
+}
+
+.services-intro {
+  color: #555;
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+}
+
+.services-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.service-card {
+  background-color: #ffffff;
+  border-radius: 20px;
+  padding: 30px 25px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+  background-color: #f0fdfa;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.service-card img {
+  width: 60px;
+  height: 60px;
+  margin-bottom: 15px;
+}
+
+.service-card h3 {
+  color: #006e7f;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #555;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .services-section {
+    padding: 40px 20px;
+  }
+
+  .service-card {
+    width: 80%;
+    max-width: 300px;
+  }
+}
+
+/* ===== Floating Contact Icons ===== */
+.contact-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.contact-icons a img {
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.contact-icons a:hover img {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+@media (max-width: 768px) {
+  .contact-icons {
+    bottom: 15px;
+    right: 15px;
+    gap: 12px;
+  }
+
+  .contact-icons a img {
+    width: 40px;
+    height: 40px;
+  }
+}
+
+/* ===== Floating Contact Icons Arredondados ===== */
+.contact-icons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 1000;
+}
+
+.contact-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* deixa o botão circular */
+  background-color: #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease,
+    background-color 0.3s ease;
+}
+
+.contact-icons a img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+}
+
+.contact-icons a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  background-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .contact-icons {
+    bottom: 15px;
+    right: 15px;
+    gap: 12px;
+  }
+
+  .contact-icons a {
+    width: 50px;
+    height: 50px;
+  }
+
+  .contact-icons a img {
+    width: 24px;
+    height: 24px;
+  }
+}
